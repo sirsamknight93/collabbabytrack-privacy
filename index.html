@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Privacy policy draft | CollabBabyTrack</title>
+    <style>
+      :root { color-scheme: dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #171a2b; color: #f8f7fc; font-size: 1rem; line-height: 1.7; }
+      main { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+      h1, h2 { line-height: 1.25; }
+      h1 { font-size: clamp(2rem, 6vw, 3rem); margin: .5rem 0 1rem; }
+      h2 { font-size: 1.3rem; margin: 2.25rem 0 .6rem; }
+      p, ul { margin: .6rem 0 1rem; }
+      li + li { margin-top: .4rem; }
+      .brand { color: #d9b8c4; font-size: .85rem; font-weight: 750; letter-spacing: .12em; }
+      .intro { color: #d5d8e8; font-size: 1.1rem; }
+      .notice { margin: 1.5rem 0; padding: 1rem 1.2rem; background: #303048; border-left: .3rem solid #f3d6c7; border-radius: .4rem; }
+      .pending { color: #f3d6c7; font-weight: 650; }
+      a { color: #f3d6c7; overflow-wrap: anywhere; }
+      a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+      .skip { position: absolute; left: -10000px; top: 0; padding: .5rem; background: #fff; color: #171a2b; }
+      .skip:focus { left: 1rem; top: 1rem; z-index: 1; }
+      footer { color: #d5d8e8; border-top: 1px solid #555c78; margin-top: 3rem; padding-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to policy</a>
+    <main id="content">
+      <header>
+        <div class="brand">BABYTRACK</div>
+        <h1>Privacy policy</h1>
+        <p class="intro">How CollabBabyTrack handles account, family and feeding information.</p>
+        <div class="notice">
+          <strong>Draft — not ready for publication.</strong> The proposed controller's legal role, postal details, lawful bases, retention periods, transfer safeguards and deletion process require review. This draft describes the Android application inspected on 11 December 2026.
+        </div>
+      </header>
+
+      <section aria-labelledby="about">
+        <h2 id="about">1. About the app</h2>
+        <p>CollabBabyTrack helps parents and caregivers record and share a baby's feeding information in a family group. It provides accounts, invitations, a shared baby profile, feeding and pumping records, history and dashboard summaries.</p>
+      </section>
+
+      <section aria-labelledby="controller">
+        <h2 id="controller">2. Controller and contact</h2>
+        <p>Samuel Knight is the individual publisher in Ireland and the proposed data controller. Privacy contact: <a href="mailto:knightsam93@gmail.com">knightsam93@gmail.com</a>.</p>
+        <p class="pending">To be confirmed: the controller designation and postal address, and whether data protection officer or EU/UK representative details are required.</p>
+        <p>The controller is responsible for explaining and responding to privacy requests.</p>
+        <p>Do not send passwords, verification codes or authentication tokens in a support request.</p>
+      </section>
+
+      <section aria-labelledby="account">
+        <h2 id="account">3. Account and family information</h2>
+        <p>Firebase Authentication processes your email address and password, account identifier, verification status and session information. It sends verification and password-reset emails when requested. Google documents that Firebase Authentication also processes IP addresses and user-agent information for service security and abuse prevention. The app stores an authentication session on the device; passwords are not stored in family records.</p>
+        <p>Family information includes a family name, optional family-specific parent display names, owner and member identifiers, roles, membership dates and lookup indexes. A partner invitation stores the recipient's email, family name and identifier, the inviting owner, status and timestamps. Acceptance also records the accepting account and time. The app looks up invitations for the signed-in email address. <span class="pending">Additional operational logs and their contents require confirmation.</span></p>
+      </section>
+
+      <section aria-labelledby="baby">
+        <h2 id="baby">4. Baby profile</h2>
+        <p>An authorised family member can enter a baby's name, date of birth and optional notes. The profile also records when it was updated. Notes can contain sensitive information; include only what is needed for your use of the app.</p>
+      </section>
+
+      <section aria-labelledby="records">
+        <h2 id="records">5. Feeding, pumping and summaries</h2>
+        <ul>
+          <li>Breastfeeding: start and end times, total and left/right durations, first breast, and notes added when editing.</li>
+          <li>Bottle feeding: time, milk type, amount offered and consumed, optional duration and notes.</li>
+          <li>Pumping: start and end times, duration, breast selection, amounts and notes.</li>
+        </ul>
+        <p>Records include an identifier, the account that recorded them, timestamps and, when edited or marked deleted, update and deletion metadata. Free text can contain additional personal or health information. History displays the records; dashboard statistics, such as feeding counts, durations and milk amounts, are calculated from them in the app. A record marked deleted is hidden from normal views but retained as a soft-deleted record and may be restored; it is not permanently erased.</p>
+      </section>
+
+      <section aria-labelledby="purposes">
+        <h2 id="purposes">6. Purposes and lawful bases</h2>
+        <p>Data is used to create and secure accounts, provide family membership and invitations, save and synchronise shared records, display history and summaries, and support account and security operations.</p>
+        <p class="pending">To be confirmed: the Article 6 GDPR lawful basis for each purpose, the Article 9 condition for any special-category health data, relevant local requirements, and how any legally required consent or other authority is obtained and recorded.</p>
+        <p>A family's sharing choice is not by itself a determination of a GDPR lawful basis.</p>
+      </section>
+
+      <section aria-labelledby="providers">
+        <h2 id="providers">7. Service providers</h2>
+        <p>Google Firebase Authentication and Cloud Firestore process account and family data to operate the app; Google may process technical request information for service and security purposes. Google generally acts as a processor for Firebase customer data under the applicable terms.</p>
+        <p>Expo EAS is used to build the Android app; that alone does not establish that it receives feeding records during app use. A disabled, unpublished deletion prototype contains optional Firebase Cloud Functions and Resend email integration; it must not be described as active without verification. The app code inspected does not establish that Firebase Analytics or Crashlytics is used; review SDK and hosting practices before publication.</p>
+        <p class="pending">To be confirmed: provider roles, terms, subprocessors, service logs and any other active providers or SDK data practices.</p>
+        <p>If this policy is published using GitHub Pages, GitHub documents that it logs visitors' IP addresses for security. <span class="pending">The applicable hosting privacy notice, provider role and retention require confirmation before publication.</span></p>
+      </section>
+
+      <section aria-labelledby="sharing">
+        <h2 id="sharing">8. Sharing within a family</h2>
+        <p>Authorised family members can access their shared baby profile, parent display names, feeding and pumping history, and summaries. Invitation recipients can see information needed to decide whether to join; the owner can see invitation details. Invite only people authorised to receive the information. Access controls cannot recall information someone has already viewed, copied or stored on a device.</p>
+        <p>Provider processing is distinct from disclosure to another family member.</p>
+        <p class="pending">Other recipients and disclosures, including support access, legal requests and provider processing beyond the controller's instructions, require confirmation.</p>
+      </section>
+
+      <section aria-labelledby="security">
+        <h2 id="security">9. Storage and security</h2>
+        <p>Firebase Authentication handles account information and Cloud Firestore stores shared app data. The app uses verified-account checks and Firestore security rules for family access; administrators and Google services may have privileged access. Google documents HTTPS/TLS for Firebase data in transit and server-side Firestore encryption. These measures are not end-to-end encryption and do not guarantee absolute security.</p>
+        <p class="pending">Deployed rules, administrator access, backup protection and encryption for every runtime data path require confirmation.</p>
+      </section>
+
+      <section aria-labelledby="offline">
+        <h2 id="offline">10. Offline storage on Android</h2>
+        <p>The app stores native authentication sessions, active breastfeeding and pumping sessions, selected family/baby context and queued activities using Expo SecureStore. On Android, SecureStore uses encrypted SharedPreferences backed by Android Keystore. Existing authentication sessions in legacy AsyncStorage are migrated when secure storage succeeds.</p>
+        <p>Pending entries may be sent to Firestore when the same account reconnects; failed or waiting items can remain on the device. Signing out alone does not establish that the offline vault was erased. Offline data may be unavailable after app data is cleared or the app is uninstalled; do not assume remote deletion can erase an offline or lost device.</p>
+        <p class="pending">Device backup settings, other SDK caches and user instructions for supported Android versions require confirmation.</p>
+      </section>
+
+      <section aria-labelledby="retention">
+        <h2 id="retention">11. Retention</h2>
+        <p class="pending">Retention periods and deletion schedules for accounts, family records, soft-deleted activities, invitations, service/security logs, offline data and backups, including any legal exceptions, have not been confirmed.</p>
+        <p>The inspected app does not establish an automatic retention period for these records. Backups and device copies may persist separately from live records.</p>
+      </section>
+
+      <section aria-labelledby="deletion">
+        <h2 id="deletion">12. Account and family data deletion</h2>
+        <p><strong>The current preview build does not provide an enabled account-deletion request flow.</strong> The in-app and web deletion implementations are prototypes; the web page has no configured contact or endpoint. A privacy contact email is provided, but a functioning deletion-request process has not been verified. Account creation is available, so this must be resolved before release.</p>
+        <p>Shared records may concern several family members. The prototype contemplates retaining shared records when another member remains, removing some identifying attribution, and separately confirming last-member family deletion. It also relies on manual review of free text and has limitations for offline devices. These are not verified live guarantees.</p>
+        <p class="pending">An operational in-app and web request route, identity verification, family and child data handling, backups, completion timelines and exceptions must be confirmed.</p>
+      </section>
+
+      <section aria-labelledby="rights">
+        <h2 id="rights">13. Privacy rights</h2>
+        <p>Depending on applicable law, individuals may have rights to access, correct, erase, restrict or object to processing, receive a portable copy, and withdraw consent where consent applies. They may also complain to a relevant supervisory authority. Rights and exceptions depend on the circumstances.</p>
+        <p class="pending">Contact monitoring, identity verification, response process, child or representative requests and applicable deadlines require confirmation.</p>
+      </section>
+
+      <section aria-labelledby="transfers">
+        <h2 id="transfers">14. International transfers</h2>
+        <p>The repository documents the development Firestore database as <code>eur3</code>; this does not establish the location of Authentication, backups, support access or all processing.</p>
+        <p class="pending">Actual regions, international recipients and transfers, and applicable EEA/UK transfer mechanisms and safeguards require confirmation.</p>
+      </section>
+
+      <section aria-labelledby="children">
+        <h2 id="children">15. Children's privacy</h2>
+        <p>The app allows caregivers to record information about a baby and processes information concerning children. Do not assume that every account holder has authority over all information entered or that the app's audience classification is settled.</p>
+        <p class="pending">Intended audience, minimum account age, parental responsibility or authority, notices, legal basis, and applicable children's privacy and Google Play requirements require confirmation.</p>
+      </section>
+
+      <section aria-labelledby="changes">
+        <h2 id="changes">16. Changes</h2>
+        <p class="pending">How policy changes will be communicated and the effective date must be confirmed. Reassess the policy if functionality, providers or data handling change.</p>
+      </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">17. Privacy contact</h2>
+        <p>Samuel Knight, individual publisher in Ireland and proposed data controller: <a href="mailto:knightsam93@gmail.com">knightsam93@gmail.com</a>.</p>
+        <p class="pending">To be confirmed: postal address and any required representative details. Add an accessible account and data deletion request link once it is operational.</p>
+      </section>
+
+      <footer>CollabBabyTrack · Privacy policy draft</footer>
+    </main>
+  </body>
+</html>
